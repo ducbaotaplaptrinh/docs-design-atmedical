@@ -3,6 +3,35 @@
 Đọc [Foundations](../foundations.md), [Components](../components.md) và [ghi chú bàn giao](../handoff.md). Nguồn và phiên bản ở [mục lục](../figma-spec.md).
 
 Nội dung dưới đây là mẫu thiết kế. Đối chiếu dữ liệu thật, bản dịch và khả năng chỉnh sửa trong Admin trước khi triển khai. Kích thước đo trong Figma là tham chiếu. Cho phép chiều cao thay đổi theo nội dung. Với chiều rộng chưa có frame riêng, dùng quy tắc ở Foundations.
+
+## Chuẩn hiện hành: UI05 Hestia bản New update — Desktop 1440
+
+Đối chiếu Figma ngày 10/12/2026. Frame chuẩn [724:13163](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13163), **1440 × 4502**, Auto Layout dọc gap 0 padding 0, clip bật, nền trắng; container nội dung 1200 (padding ngang 120 ở hầu hết section). CSS là tương đương Auto Layout từ Design panel; giá trị không đọc được ghi **NOT VERIFIED**. Chỉ Desktop 1440; responsive của frame này **NOT VERIFIED**.
+
+| Phần | Node | Y | Kích thước |
+| --- | --- | ---: | --- |
+| Site Header | [746:15718](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=746-15718) | 0 | 1440 × 76 |
+| Breadcrumb bar | [724:13165](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13165) | 76 | 1440 × 52 |
+| Product hero | [724:13167](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13167) | 128 | 1440 × 540 |
+| Product tabs | [811:15757](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=811-15757) | 668 | 1440 × 897 |
+| Hình ảnh & video thực tế | [724:13208](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13208) | 1565 | 1440 × 786 |
+| Trước / sau | [724:13219](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13219) | 2351 | 1440 × 592 |
+| FAQ | [724:13233](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13233) | 2943 | 1440 × 495 |
+| Liên quan | [724:13243](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13243) | 3438 | 1440 × 788 |
+| Footer | [816:2824](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=816-2824) | 4226 | 1440 × 276 |
+| Floating Contact | [733:15664](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=733-15664) | X1364 Y419 | 56 × 124 |
+
+- Header `Active=None`; breadcrumb padding `16px 120px`, “Trang chủ > Sản phẩm > Hestia”, màu `#526575`/`#182F41`.
+- Product hero: ngang gap 56, padding `24px 120px 56px`; Gallery 620 + Summary 524. Gallery main [724:13169](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13169) 620 × 460, radius 16, nền `#F5F8FA`, ảnh Hestia giữa (scale mode **NOT VERIFIED**), ba thumbnail 88 × 88 chồng trái, thumbnail active viền xanh. Summary [724:13178](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13178) 524 × 382 dọc gap 18: overline “THIẾT BỊ THẨM MỸ”, H1 “Hestia” 48/56 `#182F41` (font/weight **NOT VERIFIED**), dòng technology, tóm tắt, Key specs, actions 524 × 52 ngang wrap gap 12: “Nhận báo giá” pill nền `#4076CF` chữ trắng, “Xem video” outline; kích thước/typography từng nút **NOT VERIFIED**.
+- Product tabs: dọc gap 48, padding `48px 120px 96px`, nền `#F4F7FC`. Tab bar sticky [811:15758](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=811-15758) 1200 × 49, ngang gap 40, viền `#D9E2E8` 1px; tab Tổng quan (active, gạch dưới xanh), Thông số, Ứng dụng, Hình ảnh & video, FAQ. Panel Tổng quan [811:15764](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=811-15764) 1200 × 656 dọc gap 64: eyebrow “GIỚI THIỆU SẢN PHẨM”, H2, body, 3 thẻ trắng, eyebrow “ỨNG DỤNG”, H2 “Lĩnh vực ứng dụng”, 4 cột ứng dụng; kích thước thẻ/cột và typography chi tiết **NOT VERIFIED**; nội dung tab Thông số **NOT VERIFIED**.
+- Hình ảnh & video: dọc gap 48, padding `96px 120px`; Video grid [724:13214](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13214) 1200 × 374 ngang gap 24, 3 thẻ media 384 rộng, nút play + caption, nút “Mở Thư viện media” Secondary/MD; scale mode **NOT VERIFIED**.
+- Trước/sau: dọc gap 32, padding `0 120px 96px`, heading “Kết quả trước / sau”, hai placeholder viền đứt nét “Trước”/“Sau”, chỉ hiện khi có dữ liệu; kích thước placeholder **NOT VERIFIED**.
+- FAQ: dọc gap 48, padding `96px 120px`, nền `#F4F7FC`, 3 hàng accordion dấu +; chiều cao/typography **NOT VERIFIED**.
+- Liên quan: dọc gap 48, padding `96px 120px`, 3 cột Dermaxel/Antige/Andy; kích thước cột/ảnh **NOT VERIFIED**.
+- Màu: text primary `#182F41`, secondary `#526575`, brand `#0B2D48`, border `#D9E2E8`, bg subtle `#F5F8FA`, accent `#EDF5FA`, hành động `#4076CF`. Prototype/hover tab, thumbnail, FAQ **NOT VERIFIED**.
+
+Bố cục sản phẩm v2 và bảng snapshot cũ bên dưới giữ làm tham chiếu; khi khác frame trên, dùng frame New update cho UI05 Desktop.
+
 ## Bố cục sản phẩm v2
 
 Nguồn đối chiếu ngày 27/11/2026 gồm [Hestia desktop 1440 × 5312](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=595-24509) và [ghi chú UI05 v2](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=595-24601). Ghi chú xác định bố cục dùng chung cho UI05–UI12. Các bảng chi tiết bên dưới mô tả frame trong snapshot 22/11.

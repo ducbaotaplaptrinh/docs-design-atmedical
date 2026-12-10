@@ -3,6 +3,30 @@
 Đọc [Foundations](../foundations.md), [Components](../components.md) và [ghi chú bàn giao](../handoff.md). Nguồn và phiên bản ở [mục lục](../figma-spec.md).
 
 Nội dung dưới đây là mẫu thiết kế. Đối chiếu dữ liệu thật, bản dịch và khả năng chỉnh sửa trong Admin trước khi triển khai. Kích thước đo trong Figma là tham chiếu. Cho phép chiều cao thay đổi theo nội dung. Với chiều rộng chưa có frame riêng, dùng quy tắc ở Foundations.
+
+## Chuẩn hiện hành: Công nghệ / Laser Nd:YAG (v3) — Desktop 1440
+
+Đối chiếu Figma ngày 10/12/2026. Frame chuẩn [724:13754](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13754), **1440 × 2237**, Auto Layout dọc, gap 0, padding 0, clip bật, nền variable `AT/Background/Ivory Blue`. CSS dưới đây là tương đương Auto Layout đọc từ Design panel (không dùng Dev Mode); giá trị không đọc được ghi **NOT VERIFIED**. Chỉ có Desktop 1440 trong frame này; Tablet/Mobile/Wide của bản v3 **NOT VERIFIED**, không lấy frame UI04 cũ bên dưới thay thế.
+
+| Phần | Node | Y | Kích thước |
+| --- | --- | ---: | --- |
+| Header overlay | [728:3059](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=728-3059) | 0 | 1440 × 76 |
+| Banner + Giới thiệu Laser Nd:YAG | [821:2922](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=821-2922) | 0 | 1440 × 896 |
+| Thiết bị | [724:13802](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13802) | 896 | 1440 × 1065 |
+| Footer | [728:3128](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=728-3128) | 1961 | 1440 × 276 |
+| Floating Contact | [728:3149](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=728-3149) | X1364 Y756 | 56 × 124 |
+
+- Header: instance Site Header, variant `Active=Công nghệ`, trong suốt, menu Công nghệ/Thương hiệu/Sự kiện/Kiến thức/Tuyển dụng, VI/EN, tìm kiếm; màu `#0F1E3D`, mục active `#4076CF`.
+- Section Laser: dọc, gap 0, padding `92px 40px 0`, nền trắng, clip bật; container 1360.
+- Banner [821:2923](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=821-2923): 1360 × 410 tại X40 Y92, radius 32, linear gradient navy → xanh dương (stops **NOT VERIFIED**), clip bật. Nội dung [821:2950](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=821-2950) 500 × 206 tại X80 Y102, dọc gap 24: eyebrow “CÔNG NGHỆ LASER” Be Vietnam Pro SemiBold 13, letter-spacing 12%, `#B2CCFF`, gạch 32 × 2 trắng 60%; H1 “Laser Nd:YAG” Playfair Display Bold 80/100%, letter-spacing -1%, “Laser” trắng, “Nd:YAG” `#99C2FF`; tagline Be Vietnam Pro Regular 20, line-height 155%, trắng 80%.
+- Tag bước sóng: “1064 nm · Sắc tố sâu” 174 × 40 tại X734 Y300; “532 nm · Sắc tố nông” 179 × 40 tại X1105 Y70; ngang gap 8, padding `10px 16px 10px 14px`, radius 999, nền trắng 12%, viền trắng 35% 1px, background blur (giá trị **NOT VERIFIED**). Ảnh máy Andy [821:2937](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=821-2937) 251 × 370 tại X884 Y32, blend Multiply, scale mode Fit.
+- Giới thiệu [821:2956](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=821-2956): 1360 × 394, ngang gap 80, padding `36px 80px`, hai cột 560. Content dọc gap 18: H2 “Laser Nd:YAG là gì?” SemiBold 34, line-height 125%, letter-spacing -1%, `#0F1F3D`; body Regular 16, line-height 165%, `#4A5876`. Features dọc gap 12, ba thẻ Tech Feature 560 rộng, radius 20, nền `#F4F7FC`, ngang gap 16, padding `20px 24px`: “Hai bước sóng linh hoạt” 560 × 114, “Xung Q-Switched cực ngắn” 560 × 92, “An toàn cho nhiều loại da” cao 92; typography trong thẻ **NOT VERIFIED**.
+- Section Thiết bị: dọc gap 64, padding `112px 80px`, container 1280, căn giữa. H2 “Dòng máy Laser Nd:YAG” SemiBold 42/50.4, letter-spacing -1%, `#3A4458`; sub Regular 16 `#4A5876`. Devices [724:13810](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13810) 1280 × 690, ngang gap 40, ba Device Card 400 × 690 (ANDY/JTS, TRISIS PLUS+/SANHE, Q-MASTER PLUS/AMi): dọc gap 16, padding `24px 32px 40px`, radius 32, nền trắng 55%, viền `#0F1E3D` 6% 1px, variant Default; hover theo mô tả component: card trắng nổi, ảnh zoom 106%, hiện “Xem chi tiết →”. Ảnh máy trong card **NOT VERIFIED**.
+- Footer instance Site Footer 1440 × 276, padding `56px 80px 48px`, nền `#1A1C21`; Floating Contact 56 × 124, dọc gap 12 (Zalo + Social).
+- Prototype: không thấy Interaction ở node đã kiểm tra; hover chỉ xác minh qua mô tả Device Card.
+
+Phần UI04 cũ bên dưới chỉ là snapshot trước, không dùng thay chuẩn v3 ở trên.
+
 ## Frame và trạng thái
 
 | Frame | Node | W × H |

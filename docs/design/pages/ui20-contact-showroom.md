@@ -3,6 +3,27 @@
 Đọc [Foundations](../foundations.md), [Components](../components.md) và [ghi chú bàn giao](../handoff.md). Nguồn và phiên bản ở [mục lục](../figma-spec.md).
 
 Nội dung dưới đây là mẫu thiết kế. Đối chiếu dữ liệu thật, bản dịch và khả năng chỉnh sửa trong Admin trước khi triển khai. Kích thước đo trong Figma là tham chiếu. Cho phép chiều cao thay đổi theo nội dung. Với chiều rộng chưa có frame riêng, dùng quy tắc ở Foundations.
+
+## Chuẩn hiện hành: UI20 Contact & Showroom bản New update — Desktop 1440
+
+Đối chiếu Figma ngày 10/12/2026. Frame chuẩn [724:13259](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13259), **1440 × 1182**, Auto Layout dọc gap 0 padding 0, clip bật, nền trắng; container 1200. CSS là tương đương Auto Layout từ Design panel; giá trị không đọc được ghi **NOT VERIFIED**. Chỉ Desktop 1440; responsive của frame này **NOT VERIFIED**.
+
+| Phần | Node | Y | Kích thước |
+| --- | --- | ---: | --- |
+| Site Header | [746:15685](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=746-15685) | 0 | 1440 × 76 |
+| Subhero | [724:13261](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13261) | 76 | 1440 × 152 |
+| Contact | [724:13262](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13262) | 228 | 1440 × 678 |
+| Footer | [816:2810](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=816-2810) | 906 | 1440 × 276 |
+| Floating Contact | [733:15674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=733-15674) | X1364 Y529 | 56 × 124 |
+
+- Header `Active=None`. Subhero dọc gap 12, padding `32px 120px`, nền `#F5F8FA`, breadcrumb “Trang chủ > Liên hệ”, H1 “Liên hệ & showroom”.
+- Contact: ngang gap 48, padding `40px 120px`; Form card 680 + Showroom & channels 472.
+- Form card [724:13263](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13263): 680 × 598, dọc, padding 32, radius 16, viền `#D9E2E8` 1px, không effect. H2 “Gửi yêu cầu”, sub “Bạn cần A&T hỗ trợ gì?”, 6 radio thẻ 2 cột (Hestia đã chọn, Andy, Antige, Viola, Q-Master Plus, Thiết bị khác), “Họ và tên *”, hàng Email (không bắt buộc) + “Số điện thoại *”, nút pill xanh `#4076CF` “Gửi yêu cầu tư vấn →”; kích thước/gap radio, input, nút và typography form **NOT VERIFIED**.
+- Showroom & channels [724:13280](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13280): 472 × 580 dọc gap 20: hotline 0948 818 159, email customercare@atmedical.vn, địa chỉ 166–168A Phạm Phú Thứ, Phường Bảy Hiền, TP. Hồ Chí Minh, khối bản đồ nền `#EDF5FA` với pin, “Bản đồ showroom”, link “Mở trong Google Maps →”; kích thước khối bản đồ **NOT VERIFIED**.
+- Màu: brand `#0B2D48`, primary `#182F41`, secondary `#526575`, border `#D9E2E8`, bg subtle `#F5F8FA`, accent `#EDF5FA`. Typography chi tiết và prototype/hover/focus **NOT VERIFIED**.
+
+Phần UI20 cũ bên dưới chỉ là snapshot trước, không dùng thay chuẩn New update ở trên.
+
 ## Frame và trạng thái
 
 | Frame | Node | W × H |
