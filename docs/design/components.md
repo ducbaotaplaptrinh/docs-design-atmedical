@@ -37,7 +37,7 @@ Nút có focus bàn phím giữ nền mặc định và thêm vòng focus. Khi �
 
 ## Component Homepage V3
 
-Các component dưới đây thuộc Homepage V3 bản Update [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) và thay component tương ứng của hệ cũ khi triển khai Trang chủ. Chi tiết section/hiệu ứng xem [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-hiện-hành-homepage-v3-hoàn-thiện-desktop-1440).
+Các component dưới đây thuộc Homepage V3 bản Update [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) và thay component tương ứng của hệ cũ khi triển khai Trang chủ. Chi tiết section/hiệu ứng xem [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-duy-nhất-homepage-v3-hoàn-thiện-desktop-1440).
 
 | Component | Node | Kích thước mẫu | Trạng thái / hiệu ứng đã xác nhận |
 | --- | --- | --- | --- |

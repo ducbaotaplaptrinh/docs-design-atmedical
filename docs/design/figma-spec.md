@@ -10,6 +10,21 @@ Snapshot REST `2424480365962291905`, cập nhật 2026-11-22T05:24:51Z. Thiết 
 - [UI19](pages/ui19-media-social.md#trạng-thái-ra-mắt) có quyết định nội bộ tạm hoãn ở bản ra mắt.
 - Cấu trúc section và kích thước chính của [UI02](pages/ui02-about.md) khớp ở 1440 và 390 px. Bảng token màu, font và khoảng cách của hệ cũ tiếp tục tham chiếu snapshot REST; ngoại lệ V3 ghi tại file Trang chủ và Foundations/Components.
 
+### Page “Homepage khách mong muốn” — trạng thái tích hợp vào repo
+
+Kiểm kê lại ngày 10/12/2026, section `New update (5/12)` [733:15684](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=733-15684) và ghi chú thay đổi [724:12807](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-12807):
+
+| Frame thay đổi | Node | Trạng thái trong repo |
+| --- | --- | --- |
+| Homepage V3 bản Update | [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) | Đã tích hợp đầy đủ ở [UI01 · Trang chủ](pages/ui01-home.md), chuẩn duy nhất |
+| Social / Trạng thái mở (v3) | [724:13733](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13733) | Đã ghi ở UI01 và [Components](components.md) |
+| Component V3: Site Header/Footer, Floating Contact, Device/Partner/Stat Card, Client Logo | 728:3008, 728:3014, 728:3026, 724:13862, 724:13728, 724:13739, 724:13752 | Đã ghi ở [Components](components.md) |
+| Công nghệ / Laser Nd:YAG (v3) | [724:13754](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13754) | Chưa tích hợp đặc tả riêng; UI04 hiện vẫn là frame cũ |
+| UI05 / Product / Hestia / Desktop (bản trong New update) | [724:13163](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13163) | Chưa tích hợp frame này; UI05 hiện có bố cục sản phẩm v2 và bảng snapshot cũ |
+| UI20 / Contact & Showroom / Desktop (bản trong New update) | [724:13259](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13259) | Chưa tích hợp frame này; UI20 hiện vẫn là frame cũ |
+| Homepage V3 trùng tên, không nhãn Bản Update | [724:13299](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13299) | Không dùng, chỉ ghi để tránh nhầm |
+| Old option | [860:3019](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=860-3019) | Không dùng làm chuẩn, chưa tích hợp |
+
 ## Dùng với Codex
 
 1. Đọc [quy tắc triển khai giao diện public](foundations.md#quy-tắc-triển-khai-giao-diện-public) và file trang đang triển khai.
