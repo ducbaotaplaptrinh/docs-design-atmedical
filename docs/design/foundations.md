@@ -24,6 +24,10 @@
 
 Các quy tắc triển khai ở trên diễn giải bảng token hiện có. Khi một frame mới có thông số riêng đã được xác nhận, ghi ngoại lệ trong file của trang đó.
 
+### Ngoại lệ Homepage V3
+
+Trang chủ V3 bản Update [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) dùng bố cục section full-screen trên Desktop 1440, nền off-white tông xanh, heading section vẫn Be Vietnam Pro SemiBold trong bản Update dù ghi chú yêu cầu chọn lại font title theo ghi chú [724:12807](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-12807). Header V3 thực tế trong suốt, không pill/shadow; logo đối tác zoom khi hover; logo khách hàng chạy marquee hai hàng ngược chiều. Thông số section/component V3 ghi tại [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-hiện-hành-homepage-v3-hoàn-thiện-desktop-1440). V3 chưa có frame Tablet/Mobile/Wide, nên bảng responsive dưới đây vẫn là hệ cũ và không tự áp cho V3.
+
 ## Foundations
 
 Nguồn [380:386](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=380-386). Dùng navy cho primary, trắng/xám nhạt cho nền, gold cho CTA chuyển đổi và overline. Các đơn vị kích thước là px.

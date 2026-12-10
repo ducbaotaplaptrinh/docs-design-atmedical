@@ -35,6 +35,20 @@ Nút có focus bàn phím giữ nền mặc định và thêm vòng focus. Khi �
 - Lỗi cần có thông báo bằng chữ. Khi Disabled hoặc Loading, kiểm tra cả khả năng tương tác, ngoài màu hiển thị.
 
 
+## Component Homepage V3
+
+Các component dưới đây thuộc Homepage V3 bản Update [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) và thay component tương ứng của hệ cũ khi triển khai Trang chủ. Chi tiết section/hiệu ứng xem [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-hiện-hành-homepage-v3-hoàn-thiện-desktop-1440).
+
+| Component | Node | Kích thước mẫu | Trạng thái / hiệu ứng đã xác nhận |
+| --- | --- | --- | --- |
+| `Site Header` | [728:3008](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=728-3008) | 1488 × 224 (component set) | Chỉ hai variant `Active=None` và `Active=Công nghệ`; header trong suốt, không pill/shadow; mục active màu `#4076CF` |
+| `Site Footer` | [728:3014](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=728-3014) | 1440 × 276 | Footer tối giản: logo, địa chỉ, hotline, email, copyright |
+| `Floating Contact` | [728:3026](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=728-3026) | 56 × 124 | Hai nút Zalo + Social; trạng thái mở [724:13733](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13733) |
+| `Device Card` | [724:13862](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13862) | 920 × 770 (component set) | 400 × 690, radius 32, padding 24/32/40; Hover nền trắng, shadow `0 28px 56px rgba(64,118,207,.18)`, radial glow, ảnh zoom 106%, Smart animate Ease out 300 ms |
+| `Partner Card` | [724:13728](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13728) | 880 × 280 (component set) | 380 × 200, radius 24; Hover viền `#4076CF` 35%, shadow `0 20px 40px rgba(64,118,207,.18)`, logo zoom 112%, Smart animate Ease out 250 ms |
+| `Stat Card` | [724:13739](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13739) | 932 × 319 (component set) | Highlight=False nền trắng; Highlight=True gradient navy, chữ trắng; padding 36, radius 28, gap 20; gradient stops/shadow/font số NOT VERIFIED |
+| `Client Logo` | [724:13752](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13752) | 120 × 120 (component set) | Radius 20, nền trắng, viền `#0F1E3D` 6% 1 px; trên Trang chủ chạy marquee hai hàng ngược chiều, duration NOT VERIFIED |
+
 ## Thư viện component và variant
 
 Nguồn [358:1073](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=358-1073). Kích thước variant là kích thước mẫu trong thư viện.

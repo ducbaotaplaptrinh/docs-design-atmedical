@@ -2,12 +2,13 @@
 
 Snapshot REST `2424480365962291905`, cập nhật 2026-11-22T05:24:51Z. Thiết kế ở trạng thái Internal review. Link gốc mở [page Desktop 1440](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=358-1074).
 
-## Đối chiếu Figma ngày 27/11/2026
+## Đối chiếu Figma ngày 10/12/2026
 
+- **Trang chủ dùng Homepage V3 hoàn thiện bản Update** [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674), 1440 × 6378, trong section `New update (5/12)` trên page archive [0:1](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=0-1). Đặc tả chuẩn nằm ở [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-hiện-hành-homepage-v3-hoàn-thiện-desktop-1440). Frame V3 trùng tên [724:13299](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-13299), HP26 [578:18742](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=578-18742) và hệ UI01 cũ không còn là chuẩn Trang chủ.
+- V3 hiện chỉ có Desktop 1440; chưa có Tablet/Mobile/Wide V3 trong file. Không lấy responsive UI01/HP26/R01/R04 thay cho V3.
 - [UI05–UI12](pages/ui05-hestia.md#bố-cục-sản-phẩm-v2) dùng bố cục sản phẩm v2 theo ghi chú mới của Figma.
 - [UI19](pages/ui19-media-social.md#trạng-thái-ra-mắt) có quyết định nội bộ tạm hoãn ở bản ra mắt.
-- [HP26 / Homepage / Desktop 1440](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=578-18742) xuất hiện bên cạnh các bản homepage khác. Cần xác nhận frame bàn giao trước khi thay đặc tả UI01.
-- Cấu trúc section và kích thước chính của [UI02](pages/ui02-about.md) khớp ở 1440 và 390 px. Bảng token màu, font và khoảng cách tiếp tục tham chiếu snapshot REST vì lượt đọc chi tiết Figma đã hết.
+- Cấu trúc section và kích thước chính của [UI02](pages/ui02-about.md) khớp ở 1440 và 390 px. Bảng token màu, font và khoảng cách của hệ cũ tiếp tục tham chiếu snapshot REST; ngoại lệ V3 ghi tại file Trang chủ và Foundations/Components.
 
 ## Dùng với Codex
 
@@ -22,7 +23,7 @@ Mỗi mã UI có một file. Các frame loading, lỗi, form và prototype nằm
 
 | File trang | Frame chính | Số frame trong snapshot | Trạng thái tài liệu |
 | --- | --- | --- | --- |
-| [UI01 · Home](pages/ui01-home.md) | [367:2](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=367-2) (1440 × 6099) | 6 | Đặc tả hiện có |
+| [UI01 · Home](pages/ui01-home.md) | [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) (1440 × 6378) | 1 frame V3 Desktop | Chuẩn V3; hệ UI01 cũ giữ làm tham chiếu lịch sử |
 | [UI02 · About](pages/ui02-about.md) | [371:5340](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=371-5340) (1440 × 3316) | 2 | Đặc tả hiện có |
 | [UI03 · All devices](pages/ui03-all-devices.md) | [368:758](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=368-758) (1440 × 2695) | 12 | Trích xuất từ snapshot |
 | [UI04 · Device category](pages/ui04-device-category.md) | [368:1072](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=368-1072) (1440 × 1707) | 2 | Trích xuất từ snapshot |
