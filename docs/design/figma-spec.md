@@ -62,3 +62,5 @@ Mỗi mã UI có một file. Các frame loading, lỗi, form và prototype nằm
 | [UI22 · Search results](pages/ui22-search-results.md) | [373:11831](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-11831) (1440 × 1273) | 8 | Trích xuất từ snapshot |
 | [UI23 · 404 & errors](pages/ui23-errors.md) | [373:11970](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-11970) (1440 × 1033) | 4 | Trích xuất từ snapshot |
 | [UI24 · Privacy policy (draft layout)](pages/ui24-privacy-policy.md) | [373:6810](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-6810) (1440 × 1357) | 2 | Trích xuất từ snapshot |
+
+Chi tiết đầy đủ ảnh, card sản phẩm, hiệu ứng và CSS của toàn page “Homepage khách mong muốn”: [customer-page-detail-spec.md](customer-page-detail-spec.md).
