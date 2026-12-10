@@ -476,8 +476,8 @@ Các chiều rộng dưới đây là kích thước frame snapshot. Các luồn
 | Overlay / Search / Desktop / Loading | [373:15245](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-15245) | 1440 × 900 |
 | Overlay / Search / Desktop / Error | [373:15318](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-15318) | 1440 × 900 |
 | Overlay / Hestia gallery lightbox / Desktop | [373:15393](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-15393) | 1440 × 900 |
-| Homepage – Popup khuyến mãi | [387:18157](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=387-18157) | 1440 × 900 |
-| Homepage – Menu mở | [387:18195](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=387-18195) | 1440 × 900 |
+| Overlay cũ – Popup khuyến mãi (không thuộc Homepage V3) | [387:18157](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=387-18157) | 1440 × 900 |
+| Overlay cũ – Menu mở (không thuộc Homepage V3) | [387:18195](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=387-18195) | 1440 × 900 |
 | Overlay / Mobile drawer / Main | [373:15721](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-15721) | 390 × 844 |
 | Overlay / Mobile drawer / Devices open | [373:15806](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-15806) | 390 × 844 |
 | Overlay / Search / Mobile / Suggestions | [373:15902](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-15902) | 390 × 844 |
@@ -490,7 +490,7 @@ Các chiều rộng dưới đây là kích thước frame snapshot. Các luồn
 
 ### Section · Flow Desktop (page 03)
 - Flow · Đường đi · Điểm mô phỏng · Frame bắt đầu
-- D1 · Khám phá → lọc → chi tiết · Home → Khám phá thiết bị → Catalog → tìm “Hestia” / lọc Laser CO₂ → Hestia; Home → nhóm nhu cầu → UI04; Header Thiết bị → Mega menu → sản phẩm · Kết quả lọc / tìm là frame tĩnh dựng sẵn · UI01 / Home / Desktop
+- D1 · Trang chủ V3 → sản phẩm · Homepage V3 → Tất cả sản phẩm → Catalog → tìm “Hestia” / lọc Laser CO₂ → Hestia; Homepage V3 → thiết bị nổi bật → chi tiết · Chỉ dùng một Trang chủ V3 bản Update · Homepage V3 [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674)
 - D2 · Hestia → báo giá → thành công · Hestia → Nhận báo giá (giữ Hestia + Báo giá) → Gửi (trống) → lỗi → Đã điền → Đang gửi (1,5s) → Thành công → Quay lại sản phẩm; Open zoom → Lightbox; FAQ 1 → mở · Thành công là mô phỏng, không chứng minh CRM / email · UI05 / Product / Hestia
 - D3 · Demo Andy → lỗi → thử lại · Andy → Đăng ký demo → Đã điền → Đang gửi → Lỗi mạng (giữ dữ liệu) → Thử lại → Đang gửi → Thành công · Lỗi mạng là giả lập · UI21 · Andy · Demo · Filled
 - D4 · Sự kiện → chi tiết · Sự kiện → thẻ sự kiện → chi tiết (APEX đã kết thúc) → bài recap · Không có sự kiện sắp tới đã xác nhận → state “No upcoming” · UI13 / Events
@@ -500,7 +500,7 @@ Các chiều rộng dưới đây là kích thước frame snapshot. Các luồn
 
 ### Section · Flow Mobile (page 04)
 - Flow · Đường đi · Điểm mô phỏng · Frame bắt đầu
-- M1 · Menu → trang → đóng · Menu → drawer → Thiết bị (mở nhóm) → nhóm nhu cầu / trang khác; Đóng / scrim → quay lại; Floating contact → mở rộng → Gửi yêu cầu · Drawer là frame overlay tĩnh · UI01 / Home / Mobile
+- M1 · Trang chủ V3 Mobile · Chưa có frame V3 Mobile; không dùng flow/menu của Home cũ thay thế · NOT VERIFIED · Homepage V3 Desktop [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674)
 - M2 · Danh mục → bộ lọc → chi tiết · Catalog → Bộ lọc (drawer) → Áp dụng / Đặt lại → thẻ sản phẩm → chi tiết; tìm “Hestia”; trống → Xem tất cả · — · UI03 / All devices / Mobile
 - M3 · Hestia → báo giá → thành công · Hestia → Nhận báo giá → Gửi trống → lỗi → Đang gửi (1,5s) → Thành công → Quay lại · Thành công là mô phỏng · UI05 / Product / Hestia / Mobile
 - M4 · Đăng ký sự kiện (mẫu) · Mở đăng ký → lỗi → thành công · Dữ liệu mẫu (C13) · UI14 · Open (sample) Mobile

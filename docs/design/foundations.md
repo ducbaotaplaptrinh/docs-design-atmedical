@@ -26,7 +26,7 @@ Các quy tắc triển khai ở trên diễn giải bảng token hiện có. Khi
 
 ### Ngoại lệ Homepage V3
 
-Trang chủ V3 bản Update [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) dùng bố cục section full-screen trên Desktop 1440, nền off-white tông xanh, heading section vẫn Be Vietnam Pro SemiBold trong bản Update dù ghi chú yêu cầu chọn lại font title theo ghi chú [724:12807](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-12807). Header V3 thực tế trong suốt, không pill/shadow; logo đối tác zoom khi hover; logo khách hàng chạy marquee hai hàng ngược chiều. Thông số section/component V3 ghi tại [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-hiện-hành-homepage-v3-hoàn-thiện-desktop-1440). V3 chưa có frame Tablet/Mobile/Wide, nên bảng responsive dưới đây vẫn là hệ cũ và không tự áp cho V3.
+Trang chủ V3 bản Update [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) dùng bố cục section full-screen trên Desktop 1440, nền off-white tông xanh, heading section vẫn Be Vietnam Pro SemiBold trong bản Update dù ghi chú yêu cầu chọn lại font title theo ghi chú [724:12807](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=724-12807). Header V3 thực tế trong suốt, không pill/shadow; logo đối tác zoom khi hover; logo khách hàng chạy marquee hai hàng ngược chiều. Thông số section/component V3 ghi tại [UI01 · Trang chủ](pages/ui01-home.md#chuẩn-duy-nhất-homepage-v3-hoàn-thiện-desktop-1440). V3 chưa có frame Tablet/Mobile/Wide, nên bảng token responsive dưới đây vẫn là hệ cũ và không tự áp cho V3.
 
 ## Foundations
 
@@ -163,13 +163,11 @@ Nguồn quy tắc [373:17560](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0
 | Điều hướng | Menu drawer | Menu drawer | Nav + mega menu |
 
 
-| Frame | Kích thước | Figma |
+| Frame Trang chủ | Kích thước | Figma |
 | --- | --- | --- |
-| UI01 / Home / Mobile | 390 × 9285 | [367:614](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=367-614) |
-| R01 / Home / Tablet 768 | 768 × 6443 | [373:16200](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-16200) |
-| UI01 / Home / Desktop | 1440 × 6099 | [367:2](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=367-2) |
-| R04 / Home / Wide 1920 | 1920 × 6099 | [373:17041](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=373-17041) |
+| Homepage V3 hoàn thiện bản Update — chuẩn duy nhất | 1440 × 6378 | [960:2674](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=960-2674) |
+| Homepage V3 Tablet/Mobile/Wide | Chưa có frame | NOT VERIFIED |
 
 - 1920: container 1200 căn giữa, giữ nguyên cỡ chữ. Các số 350/720 là chiều rộng tham chiếu trong mode tương ứng. Dùng chiều rộng khả dụng theo gutter và giới hạn container khi triển khai trên các viewport nằm giữa các mẫu.
 - Ảnh thiết bị 4:3, `object-fit: contain`. Ảnh sự kiện/bài viết 16:9, `object-fit: cover`. Mobile đặt tóm tắt và CTA trước gallery ở trang chi tiết, in-page nav cuộn ngang. Ẩn floating contact khi form trong viewport.
-- Trang mobile còn có frame Home 375 [387:18450](https://www.figma.com/design/uYPcN6opDF68E7Bs7dQT0X/AT-Medical-%E2%80%93-Homepage?node-id=387-18450) và các frame popup/menu 375. Mẫu responsive chuẩn trong Readme là UI01 Mobile 390.
+- Trang chủ chỉ dùng Homepage V3 bản Update ở trên. Các frame Home cũ không phải mẫu responsive cho Trang chủ; khi cần Tablet/Mobile/Wide phải có thiết kế V3 hoặc quy tắc responsive được duyệt riêng.

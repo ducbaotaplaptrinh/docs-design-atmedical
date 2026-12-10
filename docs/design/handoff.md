@@ -30,13 +30,13 @@ Các mục nội dung đang chờ duyệt hoặc bổ sung:
 - C01 · UI05–UI12 · Thông số · Thông số kỹ thuật chi tiết đã xác minh từng máy · Catalogue / website cũ (chưa đối chiếu) · Bảng thông số · Dòng “Đang cập nhật” (Spec row Updating); chỉ hiển thị trường đã có nguồn
 - C02 · UI07 Q Master Plus · Ảnh, công nghệ, nhóm nhu cầu, mô tả · Không có (không dùng ảnh Q Master) · Thẻ & trang chi tiết · “Hình ảnh đang cập nhật”, “Thông tin đang cập nhật”; ẩn zoom
 - C03 · UI16 Dịch vụ · SLA / thời gian phản hồi bảo hành · Không có · Khối hậu mãi · Không hiển thị SLA; mô tả quy trình chung
-- C04 · UI01 / UI02 · Số liệu (số máy lắp đặt, phòng khám, năm…) · Không có số đã xác minh · Trust bar · Dùng Trust item dạng năng lực, không số
+- C04 · Homepage V3 / UI02 · Số liệu (số máy lắp đặt, phòng khám, năm…) · Không có số đã xác minh · Trust bar · Dùng Trust item dạng năng lực, không số
 - C06 · Toàn site · Copy marketing chính thức (hero, giới thiệu) · Brief + website cũ · Hero, section intro · Copy trung tính do designer đề xuất — cần duyệt
 - C07 · UI05–UI12 · File catalogue / brochure PDF · Chưa có link · Document link · State “Gửi yêu cầu để nhận tài liệu”
 - C08 · UI05–UI12 · Chỉ định / chống chỉ định lâm sàng, kết quả điều trị · Không có · Mục ứng dụng · Chỉ nêu nhóm ứng dụng; không cam kết kết quả, không before/after
 - C09 · Footer / UI19 · URL mạng xã hội, kênh video · Chưa xác nhận · Footer, Media · Ẩn icon social (prop social hidden); không hiển thị kênh trống
 - C10 · UI20 Liên hệ · Showroom, giờ mở cửa, bản đồ · Địa chỉ 166–168A Phạm Phú Thứ (footer website cũ) — chờ xác nhận · Contact, Showroom card · Giờ: “Đang cập nhật”; map placeholder
-- C11 · UI01 / UI02 · Logo đối tác + quyền sử dụng · Chưa có · Partner tiles · Tên đối tác dạng chữ
+- C11 · Homepage V3 / UI02 · Logo đối tác + quyền sử dụng · Chưa có · Partner tiles · Tên đối tác dạng chữ
 - C13 · UI13 / UI14 · Sự kiện sắp tới thật · Chỉ có sự kiện đã qua (APEX 2026, Workshop, Hestia Night) · Events · State “No upcoming”; frame Open / Full / Cancelled dùng dữ liệu mẫu có nhãn
 - C14 · UI15 Chuyển giao · Ảnh chuyển giao / lắp đặt thật · Không có (không dùng ảnh sửa máy) · Handover cards · Ảnh sự kiện đã có nguồn; ô ảnh trống “Hình ảnh đang cập nhật”
 - C15 · UI24 Chính sách · Nội dung pháp lý đã duyệt · Không có · Privacy page, consent · Layout draft, gắn nhãn “Bản nháp” — chưa được xác nhận pháp lý
